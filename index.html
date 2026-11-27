@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#0b0c0e">
+    <meta name="description" content="A webhook security advisory. Understand the risks of exposed webhook credentials and how to protect them.">
+
+    <title>Webhook Warning // Security Advisory</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="noise"></div>
+
+    <header class="topbar">
+        <a href="#" class="brand">
+            <span class="brand-icon">!</span>
+            WEBHOOK<span class="brand-light">WARNING</span>
+        </a>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            SECURITY ADVISORY
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO / WARNING -->
+
+        <section class="hero">
+
+            <div class="hero-meta">
+                <span>INDEPENDENT SECURITY NOTICE</span>
+                <span>REF: WH-001</span>
+            </div>
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <span class="warning-symbol">!</span>
+                    CREDENTIAL EXPOSURE RISK
+                </div>
+
+                <h1>
+                    YOUR WEBHOOK
+                    IS A <span>KEY.</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    And whoever possesses it may have access to
+                    capabilities you never intended to expose.
+                </p>
+
+                <div class="hero-divider"></div>
+
+                <p class="hero-description">
+                    A webhook URL is not just another link.
+                    It can function as a credential, granting
+                    whoever possesses it the ability to interact
+                    with the service it controls.
+                </p>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>READ THIS NOTICE CAREFULLY</span>
+                <span>SCROLL TO UNDERSTAND THE RISK ↓</span>
+            </div>
+
+        </section>
+
+
+        <!-- EXPOSURE WARNING -->
+
+        <section class="exposure section-container">
+
+            <div class="section-index">
+                <span>01</span>
+                THE EXPOSURE
+            </div>
+
+            <div class="exposure-content">
+
+                <h2>
+                    ONE URL.
+                    <span>POTENTIALLY SERIOUS CONSEQUENCES.</span>
+                </h2>
+
+                <p>
+                    Unlike a normal website address, a webhook URL
+                    may contain a secret token that authorises
+                    requests to a specific destination.
+                </p>
+
+                <p>
+                    If that URL becomes publicly accessible,
+                    anyone who obtains it may be able to use it
+                    without knowing the account owner's password.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMPACT -->
+
+        <section class="impact">
+
+            <div class="section-container">
+
+                <div class="section-index">
+                    <span>02</span>
+                    WHAT IS AT STAKE
+                </div>
+
+                <h2>
+                    WHAT CAN SOMEONE DO
+                    WITH YOUR WEBHOOK?
+                </h2>
+
+                <div class="impact-list">
+
+                    <article class="impact-item">
+                        <span class="impact-number">01</span>
+                        <div>
+                            <h3>UNAUTHORISED MESSAGES</h3>
+                            <p>
+                                An exposed messaging webhook could
+                                allow outsiders to send messages
+                                through the integration.
+                            </p>
+                        </div>
+                        <span class="impact-indicator">RISK</span>
+                    </article>
+
+                    <article class="impact-item">
+                        <span class="impact-number">02</span>
+                        <div>
+                            <h3>SPAM AND DISRUPTION</h3>
+                            <p>
+                                Automated requests could flood
+                                a destination with unwanted content.
+                            </p>
+                        </div>
+                        <span class="impact-indicator">RISK</span>
+                    </article>
+
+                    <article class="impact-item">
+                        <span class="impact-number">03</span>
+                        <div>
+                            <h3>IMPERSONATION</h3>
+                            <p>
+                                Messages may appear to originate
+                                from a trusted integration or bot.
+                            </p>
+                        </div>
+                        <span class="impact-indicator">RISK</span>
+                    </article>
+
+                    <article class="impact-item">
+                        <span class="impact-number">04</span>
+                        <div>
+                            <h3>INTEGRATION ABUSE</h3>
+                            <p>
+                                Depending on the service, exposed
+                                credentials may allow unwanted
+                                interaction with connected systems.
+                            </p>
+                        </div>
+                        <span class="impact-indicator">RISK</span>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REMEDIATION -->
+
+        <section class="remediation">
+
+            <div class="section-container">
+
+                <div class="section-index">
+                    <span>03</span>
+                    IMMEDIATE ACTION
+                </div>
+
+                <h2>
+                    ASSUME THE SECRET
+                    IS NO LONGER SECRET.
+                </h2>
+
+                <p class="remediation-intro">
+                    If your webhook URL has been exposed publicly,
+                    treat it as compromised until it has been revoked.
+                </p>
+
+                <div class="action-list">
+
+                    <div class="action-item">
+                        <span>01</span>
+                        <div>
+                            <h3>REVOKE THE OLD WEBHOOK</h3>
+                            <p>
+                                Delete or regenerate the exposed
+                                webhook through the service that
+                                created it.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span>02</span>
+                        <div>
+                            <h3>CREATE A REPLACEMENT</h3>
+                            <p>
+                                Generate a new webhook URL and
+                                update legitimate integrations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span>03</span>
+                        <div>
+                            <h3>REMOVE EXPOSED COPIES</h3>
+                            <p>
+                                Remove credentials from public
+                                repositories, source files and
+                                other accessible locations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span>04</span>
+                        <div>
+                            <h3>CHECK FOR UNUSUAL ACTIVITY</h3>
+                            <p>
+                                Review available service logs
+                                and investigate unexpected requests.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREVENTION -->
+
+        <section class="prevention section-container">
+
+            <div class="section-index">
+                <span>04</span>
+                PREVENTION
+            </div>
+
+            <h2>
+                DON'T LET IT HAPPEN AGAIN.
+            </h2>
+
+            <div class="prevention-content">
+                <p>
+                    Never hardcode webhook credentials into
+                    publicly accessible source code.
+                </p>
+
+                <p>
+                    Store secrets in environment variables
+                    or a dedicated secrets manager.
+                </p>
+
+                <p>
+                    Restrict access to credentials and rotate
+                    them whenever exposure is suspected.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+            WEBHOOK<span>WARNING</span>
+        </div>
+
+        <p>
+            Independent webhook security awareness project.
+        </p>
+
+        <p class="footer-disclaimer">
+            This notice does not independently verify a
+            vulnerability or confirm unauthorised access.
+            Always verify security claims through your
+            service provider.
+        </p>
+
+        <div class="footer-bottom">
+            <span>SECURITY STARTS WITH AWARENESS.</span>
+            <span>WH-001</span>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
